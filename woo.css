@@ -1,0 +1,19 @@
+.woocommerce ul.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0 0 24px;padding:0;list-style:none}
+.woocommerce ul.products.columns-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.woocommerce ul.products.columns-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.woocommerce ul.products.columns-5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.woocommerce ul.products::before,.woocommerce ul.products::after{display:none}
+.woocommerce ul.products li.product,.woocommerce-page ul.products li.product{float:none!important;width:auto!important;margin:0!important;padding:12px;border:1px solid var(--line);border-radius:calc(var(--r)*1.4);text-align:center}
+.woocommerce ul.products li.product a img{border-radius:var(--r)}
+.woocommerce ul.products li.product .woocommerce-loop-product__title{color:var(--ink);font-size:1rem}
+.woocommerce ul.products li.product .price,.woocommerce div.product p.price,.woocommerce div.product span.price{color:var(--accent);font-weight:700}
+.woocommerce a.button,.woocommerce button.button,.woocommerce input.button,.woocommerce #respond input#submit,.woocommerce a.button.alt,.woocommerce button.button.alt,.woocommerce input.button.alt{border-radius:var(--r);background:var(--accent);color:var(--bg);font-weight:700}
+.woocommerce a.button:hover,.woocommerce button.button:hover,.woocommerce input.button:hover,.woocommerce a.button.alt:hover,.woocommerce button.button.alt:hover{background:var(--accent);color:var(--bg);filter:brightness(1.08)}
+.woocommerce span.onsale{background:var(--glow);color:#06122b}
+.woocommerce .quantity .qty{padding:8px;border:1px solid var(--line);border-radius:var(--r)}
+.woocommerce table.shop_table{border-color:var(--line);border-radius:var(--r)}
+.woocommerce .woocommerce-breadcrumb{color:var(--muted);font-size:.83rem}
+.woocommerce .woocommerce-info,.woocommerce .woocommerce-message{border-top-color:var(--accent);background:var(--bg2);color:var(--ink)}
+.woocommerce .woocommerce-info::before,.woocommerce .woocommerce-message::before{color:var(--accent)}
+@media(max-width:960px){.woocommerce ul.products,.woocommerce ul.products.columns-4,.woocommerce ul.products.columns-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.woocommerce ul.products{gap:12px}}

@@ -1,0 +1,9 @@
+.pv-section{padding:48px 16px}
+.pv-hero-block{background:linear-gradient(165deg,var(--wave),var(--bg) 72%)}
+.pv-cta{background:var(--ink);color:var(--bg)}
+.pv-card{padding:24px;border:1px solid rgb(11 22 53/.11);border-radius:14px}
+.pv-faq{padding:14px 18px;border:1px solid rgb(11 22 53/.11);border-radius:10px}
+.pv-stats h3{color:var(--accent)}
+.is-style-pv-soft .wp-block-button__link{background:var(--wave);color:var(--ink)}
+.is-style-pv-shadow img{box-shadow:0 20px 44px rgb(11 22 53/.18)}
+.is-style-pv-glass{padding:24px;border:1px solid rgb(11 22 53/.1);border-radius:20px;background:rgb(255 255 255/.6)}
